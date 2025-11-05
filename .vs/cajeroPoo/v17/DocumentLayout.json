@@ -1,26 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\adminsena\\Documents\\cajero2\\",
+  "WorkspaceRootPath": "C:\\Users\\adminsena\\Documents\\cajeroPoo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|solutionrelative:cajero2\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|c:\\users\\adminsena\\documents\\cajeropoo\\cajero2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|solutionrelative:cajero2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|c:\\users\\adminsena\\documents\\cajero2\\cajero2\\operaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\operaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|solutionrelative:cajero2\\operaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\datos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|solutionrelative:cajero2\\datos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\IO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\IO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|solutionrelative:cajero2\\IO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\Utilidades.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\Utilidades.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:cajero2\\Utilidades.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\datos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72A97EFC-02A6-4621-B8B0-7DF7D957CAE7}|cajero2\\cajero2.csproj|solutionrelative:cajero2\\datos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -36,11 +36,11 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Operaciones.cs",
-              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\Operaciones.cs",
+              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\Operaciones.cs",
               "RelativeDocumentMoniker": "cajero2\\Operaciones.cs",
-              "ToolTip": "C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\Operaciones.cs",
+              "ToolTip": "C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\Operaciones.cs",
               "RelativeToolTip": "cajero2\\Operaciones.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAA0AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-23T00:31:57.718Z",
               "IsPinned": true,
@@ -48,13 +48,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Datos.cs",
-              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\Datos.cs",
+              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\Datos.cs",
               "RelativeDocumentMoniker": "cajero2\\Datos.cs",
-              "ToolTip": "C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\Datos.cs",
+              "ToolTip": "C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\Datos.cs",
               "RelativeToolTip": "cajero2\\Datos.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-23T00:25:58.61Z",
               "IsPinned": true,
@@ -70,39 +70,40 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "IO.cs",
-              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\IO.cs",
+              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\IO.cs",
               "RelativeDocumentMoniker": "cajero2\\IO.cs",
-              "ToolTip": "C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\IO.cs",
+              "ToolTip": "C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\IO.cs",
               "RelativeToolTip": "cajero2\\IO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowFYAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-29T01:28:17.652Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Utilidades.cs",
-              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\Utilidades.cs",
+              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\Utilidades.cs",
               "RelativeDocumentMoniker": "cajero2\\Utilidades.cs",
-              "ToolTip": "C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\Utilidades.cs",
+              "ToolTip": "C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\Utilidades.cs",
               "RelativeToolTip": "cajero2\\Utilidades.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "OverriddenGroupName": "cajero2",
-              "WhenOpened": "2025-10-29T00:37:17.591Z"
+              "WhenOpened": "2025-10-29T00:37:17.591Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\Program.cs",
               "RelativeDocumentMoniker": "cajero2\\Program.cs",
-              "ToolTip": "C:\\Users\\adminsena\\Documents\\cajero2\\cajero2\\Program.cs",
+              "ToolTip": "C:\\Users\\adminsena\\Documents\\cajeroPoo\\cajero2\\Program.cs",
               "RelativeToolTip": "cajero2\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAE0AAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "OverriddenGroupName": "cajero2",
               "WhenOpened": "2025-10-22T23:56:31.543Z",
